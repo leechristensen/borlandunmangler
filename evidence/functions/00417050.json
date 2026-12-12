@@ -1,0 +1,36 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00417050",
+  "rva": 94288,
+  "ghidra_name": "readLengthPrefixedName",
+  "signature": "undefined readLengthPrefixedName(void)",
+  "instruction_sha256": "2315a7db8d45df7a647b98f1a3b41b56d8bb1b495cc6b182a98bad5c64e2ca63",
+  "disassembly": "00417050  53  PUSH EBX\n00417051  56  PUSH ESI\n00417052  57  PUSH EDI\n00417053  55  PUSH EBP\n00417054  51  PUSH ECX\n00417055  891424  MOV dword ptr [ESP],EDX\n00417058  8bf8  MOV EDI,EAX\n0041705a  33f6  XOR ESI,ESI\n0041705c  8b1f  MOV EBX,dword ptr [EDI]\n0041705e  8bc6  MOV EAX,ESI\n00417060  03c0  ADD EAX,EAX\n00417062  8d0480  LEA EAX,[EAX + EAX*0x4]\n00417065  0fbe13  MOVSX EDX,byte ptr [EBX]\n00417068  03c2  ADD EAX,EDX\n0041706a  83c0d0  ADD EAX,-0x30\n0041706d  8bf0  MOV ESI,EAX\n0041706f  43  INC EBX\n00417070  0fbe03  MOVSX EAX,byte ptr [EBX]\n00417073  f680d9b7430002  TEST byte ptr [EAX + 0x43b7d9],0x2\n0041707a  75e2  JNZ 0x0041705e\n0041707c  53  PUSH EBX\n0041707d  e8ee120100  CALL 0x00428370\n00417082  59  POP ECX\n00417083  8bee  MOV EBP,ESI\n00417085  3bc5  CMP EAX,EBP\n00417087  730f  JNC 0x00417098\n00417089  6a01  PUSH 0x1\n0041708b  6884de4300  PUSH 0x43de84\n00417090  e82d510100  CALL 0x0042c1c2\n00417095  83c408  ADD ESP,0x8\n00417098  4b  DEC EBX\n00417099  55  PUSH EBP\n0041709a  8d4301  LEA EAX,[EBX + 0x1]\n0041709d  50  PUSH EAX\n0041709e  53  PUSH EBX\n0041709f  e84c010100  CALL 0x004271f0\n004170a4  83c40c  ADD ESP,0xc\n004170a7  c6043300  MOV byte ptr [EBX + ESI*0x1],0x0\n004170ab  891f  MOV dword ptr [EDI],EBX\n004170ad  8bc6  MOV EAX,ESI\n004170af  85c0  TEST EAX,EAX\n004170b1  740c  JZ 0x004170bf\n004170b3  803b40  CMP byte ptr [EBX],0x40\n004170b6  7501  JNZ 0x004170b9\n004170b8  46  INC ESI\n004170b9  43  INC EBX\n004170ba  48  DEC EAX\n004170bb  85c0  TEST EAX,EAX\n004170bd  75f4  JNZ 0x004170b3\n004170bf  8b0424  MOV EAX,dword ptr [ESP]\n004170c2  8930  MOV dword ptr [EAX],ESI\n004170c4  59  POP ECX\n004170c5  5d  POP EBP\n004170c6  5f  POP EDI\n004170c7  5e  POP ESI\n004170c8  5b  POP EBX\n004170c9  c3  RET\n",
+  "data_references": [],
+  "callers": [
+    {
+      "address": "004170cc",
+      "name": "appendDemangledType"
+    }
+  ],
+  "callees": [
+    {
+      "address": "004271f0",
+      "name": "FUN_004271f0"
+    },
+    {
+      "address": "00428370",
+      "name": "FUN_00428370"
+    },
+    {
+      "address": "0042c1c2",
+      "name": "FUN_0042c1c2"
+    }
+  ],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Reads and isolates a decimal-length-prefixed qualified name. */\n\nvoid readLengthPrefixedName(void)\n\n{\n  undefined4 *in_EAX;\n  uint uVar1;\n  char *pcVar2;\n  char *pcVar3;\n  uint *unaff_EBP;\n  uint uVar4;\n  \n  uVar4 = 0;\n  pcVar2 = (char *)*in_EAX;\n  do {\n    pcVar3 = pcVar2;\n    uVar4 = (uVar4 * 10 + (int)*pcVar3) - 0x30;\n    pcVar2 = pcVar3 + 1;\n  } while (((&DAT_0043b7d9)[*pcVar2] & 2) != 0);\n  uVar1 = FUN_00428370(pcVar2);\n  if (uVar1 < uVar4) {\n    FUN_0042c1c2(0x43de84);\n  }\n  FUN_004271f0((undefined4 *)pcVar3,(undefined4 *)pcVar2,uVar4);\n  pcVar3[uVar4] = '\\0';\n  *in_EAX = pcVar3;\n  uVar1 = uVar4;\n  for (; uVar4 != 0; uVar4 = uVar4 - 1) {\n    if (*pcVar3 == '@') {\n      uVar1 = uVar1 + 1;\n    }\n    pcVar3 = pcVar3 + 1;\n  }\n  *unaff_EBP = uVar1;\n  return;\n}\n\n"
+}

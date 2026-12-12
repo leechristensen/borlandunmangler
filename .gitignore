@@ -1,0 +1,28 @@
+# Rust build products (the live conformance suite makes this directory large).
+/target/
+
+# Borland/Wine products created when the controlled source probes are compiled.
+/tests/*.obj
+/tests/*.tds
+/tests/*.map
+/tests/*.exe
+/tests/*.lib
+/tests/*.log
+/tests/FIXTURE.*.TXT
+
+# Scratch Ghidra projects. The cleaned BCC32 and TDUMP databases are tracked.
+/analysis/ghidra-project/
+/analysis/bcc32-ghidra/*.lock
+/analysis/bcc32-ghidra/*.lock~
+/analysis/bcc32-ghidra/project.lock
+/analysis/bcc32-ghidra/project.lock~
+/analysis/tdump-ghidra/*.lock
+/analysis/tdump-ghidra/*.lock~
+/analysis/tdump-ghidra/project.lock
+/analysis/tdump-ghidra/project.lock~
+
+# Local editor/patch debris.
+*.swp
+*.swo
+*.orig
+*.rej

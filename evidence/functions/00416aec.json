@@ -1,0 +1,60 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00416aec",
+  "rva": 92908,
+  "ghidra_name": "formatVirtualCallThunk",
+  "signature": "undefined formatVirtualCallThunk(uint param_1, char * param_2, int param_3)",
+  "instruction_sha256": "70cc3a05695b5d319e198c0a64f2491cadf23447b59811d81928c4267d8a7f3c",
+  "disassembly": "00416aec  55  PUSH EBP\n00416aed  8bec  MOV EBP,ESP\n00416aef  53  PUSH EBX\n00416af0  56  PUSH ESI\n00416af1  57  PUSH EDI\n00416af2  8bf9  MOV EDI,ECX\n00416af4  8bf2  MOV ESI,EDX\n00416af6  8bd8  MOV EBX,EAX\n00416af8  8b4508  MOV EAX,dword ptr [EBP + 0x8]\n00416afb  48  DEC EAX\n00416afc  0f85a3000000  JNZ 0x00416ba5\n00416b02  83ff0f  CMP EDI,0xf\n00416b05  0f829a000000  JC 0x00416ba5\n00416b0b  56  PUSH ESI\n00416b0c  57  PUSH EDI\n00416b0d  be0c444300  MOV ESI,0x43440c\n00416b12  8bfb  MOV EDI,EBX\n00416b14  8bc7  MOV EAX,EDI\n00416b16  b903000000  MOV ECX,0x3\n00416b1b  f3a5  MOVSD.REP ES:EDI,ESI\n00416b1d  66a5  MOVSW ES:EDI,ESI\n00416b1f  a4  MOVSB ES:EDI,ESI\n00416b20  5f  POP EDI\n00416b21  5e  POP ESI\n00416b22  83c30e  ADD EBX,0xe\n00416b25  83ef0e  SUB EDI,0xe\n00416b28  833d9442430000  CMP dword ptr [0x00434294],0x0\n00416b2f  7414  JZ 0x00416b45\n00416b31  83ff02  CMP EDI,0x2\n00416b34  7635  JBE 0x00416b6b\n00416b36  8a06  MOV AL,byte ptr [ESI]\n00416b38  8803  MOV byte ptr [EBX],AL\n00416b3a  46  INC ESI\n00416b3b  43  INC EBX\n00416b3c  c6032c  MOV byte ptr [EBX],0x2c\n00416b3f  43  INC EBX\n00416b40  83ef02  SUB EDI,0x2\n00416b43  eb26  JMP 0x00416b6b\n00416b45  83ff06  CMP EDI,0x6\n00416b48  7621  JBE 0x00416b6b\n00416b4a  8a06  MOV AL,byte ptr [ESI]\n00416b4c  8803  MOV byte ptr [EBX],AL\n00416b4e  46  INC ESI\n00416b4f  43  INC EBX\n00416b50  c6032c  MOV byte ptr [EBX],0x2c\n00416b53  43  INC EBX\n00416b54  8a06  MOV AL,byte ptr [ESI]\n00416b56  8803  MOV byte ptr [EBX],AL\n00416b58  46  INC ESI\n00416b59  43  INC EBX\n00416b5a  c6032c  MOV byte ptr [EBX],0x2c\n00416b5d  43  INC EBX\n00416b5e  8a06  MOV AL,byte ptr [ESI]\n00416b60  8803  MOV byte ptr [EBX],AL\n00416b62  46  INC ESI\n00416b63  43  INC EBX\n00416b64  c6032c  MOV byte ptr [EBX],0x2c\n00416b67  43  INC EBX\n00416b68  83ef06  SUB EDI,0x6\n00416b6b  83ff14  CMP EDI,0x14\n00416b6e  762e  JBE 0x00416b9e\n00416b70  eb04  JMP 0x00416b76\n00416b72  8803  MOV byte ptr [EBX],AL\n00416b74  46  INC ESI\n00416b75  43  INC EBX\n00416b76  8a06  MOV AL,byte ptr [ESI]\n00416b78  3c24  CMP AL,0x24\n00416b7a  75f6  JNZ 0x00416b72\n00416b7c  c6032c  MOV byte ptr [EBX],0x2c\n00416b7f  43  INC EBX\n00416b80  46  INC ESI\n00416b81  eb04  JMP 0x00416b87\n00416b83  8803  MOV byte ptr [EBX],AL\n00416b85  46  INC ESI\n00416b86  43  INC EBX\n00416b87  8a06  MOV AL,byte ptr [ESI]\n00416b89  3c24  CMP AL,0x24\n00416b8b  75f6  JNZ 0x00416b83\n00416b8d  c6032c  MOV byte ptr [EBX],0x2c\n00416b90  43  INC EBX\n00416b91  46  INC ESI\n00416b92  eb04  JMP 0x00416b98\n00416b94  8803  MOV byte ptr [EBX],AL\n00416b96  46  INC ESI\n00416b97  43  INC EBX\n00416b98  8a06  MOV AL,byte ptr [ESI]\n00416b9a  3c24  CMP AL,0x24\n00416b9c  75f6  JNZ 0x00416b94\n00416b9e  c6035d  MOV byte ptr [EBX],0x5d\n00416ba1  43  INC EBX\n00416ba2  c60300  MOV byte ptr [EBX],0x0\n00416ba5  5f  POP EDI\n00416ba6  5e  POP ESI\n00416ba7  5b  POP EBX\n00416ba8  5d  POP EBP\n00416ba9  c20400  RET 0x4\n",
+  "data_references": [
+    {
+      "from": "00416b0d",
+      "to": "0043440c",
+      "type": "undefined4",
+      "value": "0x63765f5f"
+    },
+    {
+      "from": "00416b1b",
+      "to": "0043440c",
+      "type": "undefined4",
+      "value": "0x63765f5f"
+    },
+    {
+      "from": "00416b1b",
+      "to": "00434410",
+      "type": "undefined2",
+      "value": "0x2431"
+    },
+    {
+      "from": "00416b1d",
+      "to": "00434410",
+      "type": "undefined2",
+      "value": "0x2431"
+    },
+    {
+      "from": "00416b1f",
+      "to": "00434412",
+      "type": "string",
+      "value": "thunk__["
+    },
+    {
+      "from": "00416b28",
+      "to": "00434294",
+      "type": "undefined4",
+      "value": "0x1"
+    }
+  ],
+  "callers": [
+    {
+      "address": "00417d04",
+      "name": "demangleBorlandSymbol"
+    }
+  ],
+  "callees": [],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Formats $vc1 encoded virtual-call thunk components as __vc1$thunk__[...]. */\n\nvoid __fastcall formatVirtualCallThunk(uint param_1,char *param_2,int param_3)\n\n{\n  char cVar1;\n  undefined4 *in_EAX;\n  int iVar2;\n  char *pcVar3;\n  char *pcVar4;\n  undefined4 *puVar5;\n  undefined4 *puVar6;\n  uint uVar7;\n  \n  if ((param_3 == 1) && (0xe < param_1)) {\n    puVar5 = &DAT_0043440c;\n    puVar6 = in_EAX;\n    for (iVar2 = 3; iVar2 != 0; iVar2 = iVar2 + -1) {\n      *puVar6 = *puVar5;\n      puVar5 = puVar5 + 1;\n      puVar6 = puVar6 + 1;\n    }\n    *(undefined2 *)puVar6 = *(undefined2 *)puVar5;\n    *(undefined1 *)((int)puVar6 + 2) = *(undefined1 *)((int)puVar5 + 2);\n    pcVar3 = (char *)((int)in_EAX + 0xe);\n    uVar7 = param_1 - 0xe;\n    if (g_flatMemoryModel == 0) {\n      if (6 < uVar7) {\n        *pcVar3 = *param_2;\n        *(undefined1 *)((int)in_EAX + 0xf) = 0x2c;\n        *(char *)(in_EAX + 4) = param_2[1];\n        *(undefined1 *)((int)in_EAX + 0x11) = 0x2c;\n        *(char *)((int)in_EAX + 0x12) = param_2[2];\n        param_2 = param_2 + 3;\n        *(undefined1 *)((int)in_EAX + 0x13) = 0x2c;\n        pcVar3 = (char *)(in_EAX + 5);\n        uVar7 = param_1 - 0x14;\n      }\n    }\n    else if (2 < uVar7) {\n      *pcVar3 = *param_2;\n      param_2 = param_2 + 1;\n      *(undefined1 *)((int)in_EAX + 0xf) = 0x2c;\n      pcVar3 = (char *)(in_EAX + 4);\n      uVar7 = param_1 - 0x10;\n    }\n    if (0x14 < uVar7) {\n      for (; *param_2 != '$'; param_2 = param_2 + 1) {\n        *pcVar3 = *param_2;\n        pcVar3 = pcVar3 + 1;\n      }\n      *pcVar3 = ',';\n      while( true ) {\n        pcVar4 = pcVar3 + 1;\n        cVar1 = param_2[1];\n        if (cVar1 == '$') break;\n        *pcVar4 = cVar1;\n        pcVar3 = pcVar4;\n        param_2 = param_2 + 1;\n      }\n      *pcVar4 = ',';\n      pcVar3 = pcVar3 + 2;\n      for (pcVar4 = param_2 + 2; *pcVar4 != '$'; pcVar4 = pcVar4 + 1) {\n        *pcVar3 = *pcVar4;\n        pcVar3 = pcVar3 + 1;\n      }\n    }\n    *pcVar3 = ']';\n    pcVar3[1] = '\\0';\n  }\n  return;\n}\n\n"
+}

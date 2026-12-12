@@ -1,0 +1,72 @@
+break * 0x472228
+cont
+set *(int*)0x4e3910 = 0x4e190c
+set *(int*)0x4e3750 = 0
+set *(int*)0x4e3754 = 0x4e3700
+set *(int*)0x4e3758 = 0
+set *(int*)0x4e375c = 0x105
+set *(int*)0x4e3760 = 0
+set *(char*)0x4e3764 = 1
+set *(char*)0x4e3765 = 0
+set *(int*)0x4bbd0c = 0x4e3750
+set $eax = 0x4e3700
+set $eip = 0x471f08
+break * 0x471f8e
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 2
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 3
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 4
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 5
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 1
+set *(char*)0x4e3765 = 1
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 2
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 3
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 4
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+set *(int*)0x4e3910 = 0x4e190c
+set *(char*)0x4e3764 = 5
+set $eax = 0x4e3700
+set $eip = 0x471f08
+cont
+x /s 0x4e190c
+quit

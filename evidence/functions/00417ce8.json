@@ -1,0 +1,23 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00417ce8",
+  "rva": 97512,
+  "ghidra_name": "findStringEnd",
+  "signature": "undefined findStringEnd(void)",
+  "instruction_sha256": "e3674ab02386c88d31c72e51d0bfacb2d9d66d00be3ae8659ca00d497b860e04",
+  "disassembly": "00417ce8  8bd0  MOV EDX,EAX\n00417cea  eb0f  JMP 0x00417cfb\n00417cec  803a3a  CMP byte ptr [EDX],0x3a\n00417cef  7509  JNZ 0x00417cfa\n00417cf1  807a013a  CMP byte ptr [EDX + 0x1],0x3a\n00417cf5  7503  JNZ 0x00417cfa\n00417cf7  8d4202  LEA EAX,[EDX + 0x2]\n00417cfa  42  INC EDX\n00417cfb  803a00  CMP byte ptr [EDX],0x0\n00417cfe  75ec  JNZ 0x00417cec\n00417d00  c3  RET\n",
+  "data_references": [],
+  "callers": [
+    {
+      "address": "00417d04",
+      "name": "demangleBorlandSymbol"
+    }
+  ],
+  "callees": [],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Returns the NUL terminator used in special-name reconstruction. */\n\nvoid findStringEnd(void)\n\n{\n  char *in_EAX;\n  \n  for (; *in_EAX != '\\0'; in_EAX = in_EAX + 1) {\n  }\n  return;\n}\n\n"
+}

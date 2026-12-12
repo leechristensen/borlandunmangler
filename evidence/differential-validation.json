@@ -1,0 +1,25 @@
+{
+  "oracle": {
+    "program": "TDUMP 5.0.13.1",
+    "binary_sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+    "mode_a": "default demangling",
+    "mode_b": "-m raw decorated names"
+  },
+  "corpus": {
+    "path": "reference/fixtures/bidsi.lib",
+    "sha256": "027a4eec0098258bd9f8f0c36aa3dcbba933d3ad96da0f5ee3134499cdb4dd96",
+    "omf_symbol_records": 594,
+    "impdef_symbols_compared": 363,
+    "unique_decorated_names": 488
+  },
+  "result": {
+    "structured_renders_retaining_borland_discriminator": 325,
+    "tdump_compatible_projection_matches": 287,
+    "safe_errors": 0,
+    "tdump_reference_as_pointer_mismatches": 73,
+    "tdump_cursor_or_argument_mismatches": 3,
+    "total_known_tdump_rendering_mismatches": 76,
+    "mismatch_ledger_sha256": "22a11effb48ee3d7a383938ac9c41be4b35efac18e5f7ca667002a6affb0a9bc",
+    "note": "Rust retains 325 encoded @0 import discriminators as [borland#0], while TDUMP suppresses them; the 287 comparison count explicitly projects only that marker away. Of the remaining 76 differences, TDUMP renders 73 references as pointers and has three cursor/argument errors, including @TBinaryTreeKiller@0Apply$qn29TBinarySearchTreeBase@BinNodet1. The Rust grammar parses and re-emits every input structurally."
+  }
+}

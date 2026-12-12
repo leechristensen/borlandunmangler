@@ -1,0 +1,7 @@
+break * 0x471741
+cont
+set *(short*)($ebx + 0xc) = 0x13
+break * 0x47206c
+cont
+x /s 0x4e190c
+quit

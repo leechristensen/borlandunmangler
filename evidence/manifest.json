@@ -1,0 +1,106 @@
+{
+  "binary": {
+    "path": "reference/tdump/tdump.exe",
+    "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+    "ghidra_version": "12.1.2",
+    "analysis": "fresh import through ghidrarpc; no prior tdump workspace used"
+  },
+  "functions": [
+    {
+      "address": "00416aec",
+      "name": "format_virtual_call_thunk",
+      "evidence": "functions/00416aec.json",
+      "proof": "Recognizes the $vc1 thunk form, copies the __vc1$thunk__[ prefix, decodes flat/non-flat adjustment components, and closes the bracket.",
+      "rust": ["parser::parse", "render::render_decorated"]
+    },
+    {
+      "address": "00416bac",
+      "name": "format_typed_descriptor",
+      "evidence": "functions/00416bac.json",
+      "proof": "Copies __tpdsc__[, delegates its payload to the recursive type decoder, and appends ].",
+      "rust": ["parser::parse", "render::render_decorated"]
+    },
+    {
+      "address": "00416c0c",
+      "name": "decode_operator_token",
+      "evidence": "functions/00416c0c.json",
+      "proof": "Performs an exact lookup in the null-terminated token/operator pair table at 0x004342ac and rejects unknown tokens.",
+      "rust": ["parser::operator", "render::render_operator"]
+    },
+    {
+      "address": "00416c60",
+      "name": "append_demangled_scope",
+      "evidence": "functions/00416c60.json",
+      "proof": "Maps @ to :: and parses %...% template scopes with type, integral, global-address, and member-address arguments.",
+      "rust": ["parser::split_scopes", "parser::parse_scope_component", "render::render_scope_component"]
+    },
+    {
+      "address": "00416ecc",
+      "name": "skip_qualified_name_thunk",
+      "evidence": "functions/00416ecc.json",
+      "proof": "One-byte entry thunk into the qualified-name scanner at 0x00416ecf.",
+      "rust": ["parser::split_scopes"]
+    },
+    {
+      "address": "00416ecf",
+      "name": "skip_qualified_name",
+      "evidence": "functions/00416ecf.json",
+      "proof": "Scans qualified-name payloads to $ and % delimiters while respecting the optional value separator.",
+      "rust": ["parser::split_scopes", "parser::parse_scope_component"]
+    },
+    {
+      "address": "00416ef4",
+      "name": "skip_demangle_escape",
+      "evidence": "functions/00416ef4.json",
+      "proof": "Walks nested % template escapes, type payloads, qualified names, numeric lengths, and value payloads with boundary assertions.",
+      "rust": ["parser::signature_delimiter", "parser::split_scopes", "parser::parse_scope_component"]
+    },
+    {
+      "address": "00417050",
+      "name": "read_length_prefixed_name",
+      "evidence": "functions/00417050.json",
+      "proof": "Reads a decimal byte length, bounds-checks it, isolates the name, and accounts for @ expansion during rendering.",
+      "rust": ["parser::Parser::parse_length_name"]
+    },
+    {
+      "address": "004170cc",
+      "name": "append_demangled_type",
+      "evidence": "functions/004170cc.json",
+      "proof": "Recursive type decoder for primitives, signedness, CV qualifiers, arrays, pointers/references, functions, named types, member pointers, memory models, and calling conventions.",
+      "rust": ["parser::Parser::parse_type", "render::render_type"]
+    },
+    {
+      "address": "00417a78",
+      "name": "append_demangled_argument_list",
+      "evidence": "functions/00417a78.json",
+      "proof": "Parses void/empty and variadic lists, recursively decodes argument types, and resolves t-indexed prior-type references.",
+      "rust": ["parser::Parser::parse_argument_list", "render::render_arguments"]
+    },
+    {
+      "address": "00417ce8",
+      "name": "find_string_end",
+      "evidence": "functions/00417ce8.json",
+      "proof": "Finds the terminator used while reconstructing constructor and destructor names from the final scope.",
+      "rust": ["render::render_name"]
+    },
+    {
+      "address": "00417d04",
+      "name": "demangle_borland_symbol",
+      "evidence": "functions/00417d04.json",
+      "proof": "Top-level classifier for undecorated names, scopes, ordinary/special names, constructors, destructors, operators, conversions, descriptors, thunks, signatures, qualifiers, and calling conventions.",
+      "rust": ["parse", "parser::parse", "render", "render::render_decorated"]
+    }
+  ],
+  "data": [
+    {
+      "address": "00434294",
+      "name": "flat_memory_model",
+      "proof": "Selects flat-model pointer and thunk rendering branches."
+    },
+    {
+      "address": "004342ac",
+      "name": "operator_token_table",
+      "proof": "Forty-four encoded token/operator spelling pairs exported by ExportOperatorTable.java."
+    }
+  ]
+}

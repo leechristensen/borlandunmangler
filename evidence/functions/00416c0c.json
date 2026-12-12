@@ -1,0 +1,119 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00416c0c",
+  "rva": 93196,
+  "ghidra_name": "decodeOperatorToken",
+  "signature": "undefined * decodeOperatorToken(void)",
+  "instruction_sha256": "f7a3b22c18b79fa71cf2ae3ad6c00f6c75c019e55edf26d3368fcee96d4d9d35",
+  "disassembly": "00416c0c  53  PUSH EBX\n00416c0d  56  PUSH ESI\n00416c0e  57  PUSH EDI\n00416c0f  8bf8  MOV EDI,EAX\n00416c11  bbac424300  MOV EBX,0x4342ac\n00416c16  eb03  JMP 0x00416c1b\n00416c18  83c308  ADD EBX,0x8\n00416c1b  8b33  MOV ESI,dword ptr [EBX]\n00416c1d  85f6  TEST ESI,ESI\n00416c1f  7422  JZ 0x00416c43\n00416c21  8bc6  MOV EAX,ESI\n00416c23  8bd7  MOV EDX,EDI\n00416c25  8a08  MOV CL,byte ptr [EAX]\n00416c27  3a0a  CMP CL,byte ptr [EDX]\n00416c29  75ed  JNZ 0x00416c18\n00416c2b  84c9  TEST CL,CL\n00416c2d  7412  JZ 0x00416c41\n00416c2f  8a4801  MOV CL,byte ptr [EAX + 0x1]\n00416c32  3a4a01  CMP CL,byte ptr [EDX + 0x1]\n00416c35  75e1  JNZ 0x00416c18\n00416c37  83c002  ADD EAX,0x2\n00416c3a  83c202  ADD EDX,0x2\n00416c3d  84c9  TEST CL,CL\n00416c3f  75e4  JNZ 0x00416c25\n00416c41  75d5  JNZ 0x00416c18\n00416c43  833b00  CMP dword ptr [EBX],0x0\n00416c46  750f  JNZ 0x00416c57\n00416c48  6a01  PUSH 0x1\n00416c4a  6884de4300  PUSH 0x43de84\n00416c4f  e86e550100  CALL 0x0042c1c2\n00416c54  83c408  ADD ESP,0x8\n00416c57  8b4304  MOV EAX,dword ptr [EBX + 0x4]\n00416c5a  5f  POP EDI\n00416c5b  5e  POP ESI\n00416c5c  5b  POP EBX\n00416c5d  c3  RET\n",
+  "data_references": [
+    {
+      "from": "00416c11",
+      "to": "004342ac",
+      "type": "pointer",
+      "value": "00434426"
+    },
+    {
+      "from": "00416c1b",
+      "to": "004342ac",
+      "type": "pointer",
+      "value": "00434426"
+    },
+    {
+      "from": "00416c1b",
+      "to": "004342b4",
+      "type": "pointer",
+      "value": "0043442c"
+    },
+    {
+      "from": "00416c1b",
+      "to": "004342bc",
+      "type": "undefined *",
+      "value": "00434432"
+    },
+    {
+      "from": "00416c25",
+      "to": "00434426",
+      "type": "undefined1",
+      "value": "0x61"
+    },
+    {
+      "from": "00416c25",
+      "to": "00434428",
+      "type": "undefined1",
+      "value": "0x64"
+    },
+    {
+      "from": "00416c25",
+      "to": "0043442c",
+      "type": "undefined1",
+      "value": "0x61"
+    },
+    {
+      "from": "00416c25",
+      "to": "00434432",
+      "type": "undefined1",
+      "value": "0x61"
+    },
+    {
+      "from": "00416c2f",
+      "to": "00434427",
+      "type": "undefined1",
+      "value": "0x64"
+    },
+    {
+      "from": "00416c2f",
+      "to": "00434429",
+      "type": "undefined1",
+      "value": "0x0"
+    },
+    {
+      "from": "00416c2f",
+      "to": "0043442d",
+      "type": "undefined1",
+      "value": "0x64"
+    },
+    {
+      "from": "00416c43",
+      "to": "004342ac",
+      "type": "pointer",
+      "value": "00434426"
+    },
+    {
+      "from": "00416c43",
+      "to": "004342b4",
+      "type": "pointer",
+      "value": "0043442c"
+    },
+    {
+      "from": "00416c43",
+      "to": "004342bc",
+      "type": "undefined *",
+      "value": "00434432"
+    },
+    {
+      "from": "00416c57",
+      "to": "004342b0",
+      "type": "pointer",
+      "value": "0043442a"
+    }
+  ],
+  "callers": [
+    {
+      "address": "00417d04",
+      "name": "demangleBorlandSymbol"
+    }
+  ],
+  "callees": [
+    {
+      "address": "0042c1c2",
+      "name": "FUN_0042c1c2"
+    }
+  ],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Looks up an exact encoded operator token in the table at 0x004342ac. */\n\nundefined * decodeOperatorToken(void)\n\n{\n  char *pcVar1;\n  char *in_EAX;\n  char *pcVar2;\n  char *pcVar3;\n  undefined **ppuVar4;\n  bool bVar5;\n  \n  for (ppuVar4 = &g_operatorTokenTable; pcVar2 = *ppuVar4, pcVar3 = in_EAX, pcVar2 != (char *)0x0;\n      ppuVar4 = ppuVar4 + 2) {\n    do {\n      if (*pcVar2 != *pcVar3) goto LAB_00416c18;\n      bVar5 = true;\n      if (*pcVar2 == '\\0') break;\n      pcVar1 = pcVar2 + 1;\n      if (*pcVar1 != pcVar3[1]) goto LAB_00416c18;\n      pcVar2 = pcVar2 + 2;\n      bVar5 = *pcVar1 == '\\0';\n      pcVar3 = pcVar3 + 2;\n    } while (!bVar5);\n    if (bVar5) break;\nLAB_00416c18:\n  }\n  if (*ppuVar4 == (undefined *)0x0) {\n    FUN_0042c1c2(0x43de84);\n  }\n  return ppuVar4[1];\n}\n\n"
+}

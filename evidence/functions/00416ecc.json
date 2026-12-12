@@ -1,0 +1,23 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00416ecc",
+  "rva": 93900,
+  "ghidra_name": "skipQualifiedNameThunk",
+  "signature": "undefined skipQualifiedNameThunk(void)",
+  "instruction_sha256": "8074b79a17789899edb3a3e6b9972255a94a2c44396e3067abcc3d6d4c678be8",
+  "disassembly": "00416ecc  eb01  JMP 0x00416ecf\n",
+  "data_references": [],
+  "callers": [
+    {
+      "address": "00416ef4",
+      "name": "skipDemangleEscape"
+    }
+  ],
+  "callees": [],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Entry thunk into skipQualifiedName. */\n\nvoid skipQualifiedNameThunk(void)\n\n{\n  char *in_EAX;\n  \n  for (; (*in_EAX != '$' && (*in_EAX != '%')); in_EAX = in_EAX + 1) {\n  }\n  if (*in_EAX == '$') {\n    in_EAX = in_EAX + 1;\n  }\n  for (; (*in_EAX != '$' && (*in_EAX != '%')); in_EAX = in_EAX + 1) {\n  }\n  return;\n}\n\n"
+}

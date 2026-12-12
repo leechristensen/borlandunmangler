@@ -1,0 +1,95 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00417a78",
+  "rva": 96888,
+  "ghidra_name": "appendDemangledArgumentList",
+  "signature": "undefined appendDemangledArgumentList(uint * param_1, undefined4 * param_2)",
+  "instruction_sha256": "aff4ca174d9bd639d06703e6229a83899d3ff6321be3b4f70dd7ad3afd907853",
+  "disassembly": "00417a78  53  PUSH EBX\n00417a79  56  PUSH ESI\n00417a7a  57  PUSH EDI\n00417a7b  55  PUSH EBP\n00417a7c  81c44cffffff  ADD ESP,0xffffff4c\n00417a82  894c2408  MOV dword ptr [ESP + 0x8],ECX\n00417a86  89542404  MOV dword ptr [ESP + 0x4],EDX\n00417a8a  890424  MOV dword ptr [ESP],EAX\n00417a8d  8b0424  MOV EAX,dword ptr [ESP]\n00417a90  8b00  MOV EAX,dword ptr [EAX]\n00417a92  8944240c  MOV dword ptr [ESP + 0xc],EAX\n00417a96  8b442404  MOV EAX,dword ptr [ESP + 0x4]\n00417a9a  8b00  MOV EAX,dword ptr [EAX]\n00417a9c  89442410  MOV dword ptr [ESP + 0x10],EAX\n00417aa0  8b442408  MOV EAX,dword ptr [ESP + 0x8]\n00417aa4  8b00  MOV EAX,dword ptr [EAX]\n00417aa6  89442414  MOV dword ptr [ESP + 0x14],EAX\n00417aaa  33ff  XOR EDI,EDI\n00417aac  a1a8de4300  MOV EAX,[0x0043dea8]\n00417ab1  89442418  MOV dword ptr [ESP + 0x18],EAX\n00417ab5  a1a4de4300  MOV EAX,[0x0043dea4]\n00417aba  8944241c  MOV dword ptr [ESP + 0x1c],EAX\n00417abe  837c241400  CMP dword ptr [ESP + 0x14],0x0\n00417ac3  7616  JBE 0x00417adb\n00417ac5  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417ac9  c60028  MOV byte ptr [EAX],0x28\n00417acc  ff442410  INC dword ptr [ESP + 0x10]\n00417ad0  ff4c2414  DEC dword ptr [ESP + 0x14]\n00417ad4  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417ad8  c60000  MOV byte ptr [EAX],0x0\n00417adb  8b44240c  MOV EAX,dword ptr [ESP + 0xc]\n00417adf  803876  CMP byte ptr [EAX],0x76\n00417ae2  7509  JNZ 0x00417aed\n00417ae4  ff44240c  INC dword ptr [ESP + 0xc]\n00417ae8  e9a3010000  JMP 0x00417c90\n00417aed  8d74bc24  LEA ESI,[ESP + EDI*0x4 + 0x24]\n00417af1  47  INC EDI\n00417af2  83c604  ADD ESI,0x4\n00417af5  83ff24  CMP EDI,0x24\n00417af8  720f  JC 0x00417b09\n00417afa  6a01  PUSH 0x1\n00417afc  6884de4300  PUSH 0x43de84\n00417b01  e8bc460100  CALL 0x0042c1c2\n00417b06  83c408  ADD ESP,0x8\n00417b09  33c0  XOR EAX,EAX\n00417b0b  8906  MOV dword ptr [ESI],EAX\n00417b0d  8b44240c  MOV EAX,dword ptr [ESP + 0xc]\n00417b11  803874  CMP byte ptr [EAX],0x74\n00417b14  0f85ce000000  JNZ 0x00417be8\n00417b1a  ff44240c  INC dword ptr [ESP + 0xc]\n00417b1e  8b44240c  MOV EAX,dword ptr [ESP + 0xc]\n00417b22  0fbe00  MOVSX EAX,byte ptr [EAX]\n00417b25  f680d9b7430002  TEST byte ptr [EAX + 0x43b7d9],0x2\n00417b2c  7407  JZ 0x00417b35\n00417b2e  8bd8  MOV EBX,EAX\n00417b30  83c3d0  ADD EBX,-0x30\n00417b33  eb26  JMP 0x00417b5b\n00417b35  8b54240c  MOV EDX,dword ptr [ESP + 0xc]\n00417b39  0fbe12  MOVSX EDX,byte ptr [EDX]\n00417b3c  f682d9b7430008  TEST byte ptr [EDX + 0x43b7d9],0x8\n00417b43  7407  JZ 0x00417b4c\n00417b45  8bd8  MOV EBX,EAX\n00417b47  83c3a9  ADD EBX,-0x57\n00417b4a  eb0f  JMP 0x00417b5b\n00417b4c  6a01  PUSH 0x1\n00417b4e  6884de4300  PUSH 0x43de84\n00417b53  e86a460100  CALL 0x0042c1c2\n00417b58  83c408  ADD ESP,0x8\n00417b5b  3bfb  CMP EDI,EBX\n00417b5d  730f  JNC 0x00417b6e\n00417b5f  6a01  PUSH 0x1\n00417b61  6884de4300  PUSH 0x43de84\n00417b66  e857460100  CALL 0x0042c1c2\n00417b6b  83c408  ADD ESP,0x8\n00417b6e  8b44240c  MOV EAX,dword ptr [ESP + 0xc]\n00417b72  803800  CMP byte ptr [EAX],0x0\n00417b75  7404  JZ 0x00417b7b\n00417b77  ff44240c  INC dword ptr [ESP + 0xc]\n00417b7b  8b449c24  MOV EAX,dword ptr [ESP + EBX*0x4 + 0x24]\n00417b7f  85c0  TEST EAX,EAX\n00417b81  7454  JZ 0x00417bd7\n00417b83  50  PUSH EAX\n00417b84  e8e7070100  CALL 0x00428370\n00417b89  59  POP ECX\n00417b8a  8be8  MOV EBP,EAX\n00417b8c  3b6c2414  CMP EBP,dword ptr [ESP + 0x14]\n00417b90  773a  JA 0x00417bcc\n00417b92  8b449c24  MOV EAX,dword ptr [ESP + EBX*0x4 + 0x24]\n00417b96  8b542410  MOV EDX,dword ptr [ESP + 0x10]\n00417b9a  56  PUSH ESI\n00417b9b  57  PUSH EDI\n00417b9c  8bf8  MOV EDI,EAX\n00417b9e  8bf2  MOV ESI,EDX\n00417ba0  33c0  XOR EAX,EAX\n00417ba2  83c9ff  OR ECX,0xffffffff\n00417ba5  f2ae  SCASB.REPNE ES:EDI\n00417ba7  f7d1  NOT ECX\n00417ba9  2bf9  SUB EDI,ECX\n00417bab  87f7  XCHG EDI,ESI\n00417bad  8bc7  MOV EAX,EDI\n00417baf  8bd1  MOV EDX,ECX\n00417bb1  c1e902  SHR ECX,0x2\n00417bb4  f3a5  MOVSD.REP ES:EDI,ESI\n00417bb6  8bca  MOV ECX,EDX\n00417bb8  83e103  AND ECX,0x3\n00417bbb  f3a4  MOVSB.REP ES:EDI,ESI\n00417bbd  5f  POP EDI\n00417bbe  5e  POP ESI\n00417bbf  016c2410  ADD dword ptr [ESP + 0x10],EBP\n00417bc3  296c2414  SUB dword ptr [ESP + 0x14],EBP\n00417bc7  e98e000000  JMP 0x00417c5a\n00417bcc  33c0  XOR EAX,EAX\n00417bce  89442414  MOV dword ptr [ESP + 0x14],EAX\n00417bd2  e983000000  JMP 0x00417c5a\n00417bd7  6a01  PUSH 0x1\n00417bd9  6884de4300  PUSH 0x43de84\n00417bde  e8df450100  CALL 0x0042c1c2\n00417be3  83c408  ADD ESP,0x8\n00417be6  eb72  JMP 0x00417c5a\n00417be8  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417bec  89442420  MOV dword ptr [ESP + 0x20],EAX\n00417bf0  6a00  PUSH 0x0\n00417bf2  8d4c2418  LEA ECX,[ESP + 0x18]\n00417bf6  8d542414  LEA EDX,[ESP + 0x14]\n00417bfa  8d442410  LEA EAX,[ESP + 0x10]\n00417bfe  e8c9f4ffff  CALL 0x004170cc\n00417c03  8b442420  MOV EAX,dword ptr [ESP + 0x20]\n00417c07  50  PUSH EAX\n00417c08  e863070100  CALL 0x00428370\n00417c0d  59  POP ECX\n00417c0e  8be8  MOV EBP,EAX\n00417c10  45  INC EBP\n00417c11  3b2da8de4300  CMP EBP,dword ptr [0x0043dea8]\n00417c17  7741  JA 0x00417c5a\n00417c19  a1a4de4300  MOV EAX,[0x0043dea4]\n00417c1e  8906  MOV dword ptr [ESI],EAX\n00417c20  a1a4de4300  MOV EAX,[0x0043dea4]\n00417c25  8b542420  MOV EDX,dword ptr [ESP + 0x20]\n00417c29  56  PUSH ESI\n00417c2a  57  PUSH EDI\n00417c2b  8bf0  MOV ESI,EAX\n00417c2d  8bfa  MOV EDI,EDX\n00417c2f  33c0  XOR EAX,EAX\n00417c31  83c9ff  OR ECX,0xffffffff\n00417c34  f2ae  SCASB.REPNE ES:EDI\n00417c36  f7d1  NOT ECX\n00417c38  2bf9  SUB EDI,ECX\n00417c3a  87f7  XCHG EDI,ESI\n00417c3c  8bc7  MOV EAX,EDI\n00417c3e  8bd1  MOV EDX,ECX\n00417c40  c1e902  SHR ECX,0x2\n00417c43  f3a5  MOVSD.REP ES:EDI,ESI\n00417c45  8bca  MOV ECX,EDX\n00417c47  83e103  AND ECX,0x3\n00417c4a  f3a4  MOVSB.REP ES:EDI,ESI\n00417c4c  5f  POP EDI\n00417c4d  5e  POP ESI\n00417c4e  012da4de4300  ADD dword ptr [0x0043dea4],EBP\n00417c54  292da8de4300  SUB dword ptr [0x0043dea8],EBP\n00417c5a  8b44240c  MOV EAX,dword ptr [ESP + 0xc]\n00417c5e  0fbe00  MOVSX EAX,byte ptr [EAX]\n00417c61  f680d9b743000e  TEST byte ptr [EAX + 0x43b7d9],0xe\n00417c68  7426  JZ 0x00417c90\n00417c6a  837c241400  CMP dword ptr [ESP + 0x14],0x0\n00417c6f  0f867cfeffff  JBE 0x00417af1\n00417c75  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417c79  c6002c  MOV byte ptr [EAX],0x2c\n00417c7c  ff442410  INC dword ptr [ESP + 0x10]\n00417c80  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417c84  c60000  MOV byte ptr [EAX],0x0\n00417c87  ff4c2414  DEC dword ptr [ESP + 0x14]\n00417c8b  e961feffff  JMP 0x00417af1\n00417c90  837c241400  CMP dword ptr [ESP + 0x14],0x0\n00417c95  760f  JBE 0x00417ca6\n00417c97  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417c9b  c60029  MOV byte ptr [EAX],0x29\n00417c9e  ff442410  INC dword ptr [ESP + 0x10]\n00417ca2  ff4c2414  DEC dword ptr [ESP + 0x14]\n00417ca6  8b442410  MOV EAX,dword ptr [ESP + 0x10]\n00417caa  c60000  MOV byte ptr [EAX],0x0\n00417cad  8b442418  MOV EAX,dword ptr [ESP + 0x18]\n00417cb1  a3a8de4300  MOV [0x0043dea8],EAX\n00417cb6  8b44241c  MOV EAX,dword ptr [ESP + 0x1c]\n00417cba  a3a4de4300  MOV [0x0043dea4],EAX\n00417cbf  8b0424  MOV EAX,dword ptr [ESP]\n00417cc2  8b54240c  MOV EDX,dword ptr [ESP + 0xc]\n00417cc6  8910  MOV dword ptr [EAX],EDX\n00417cc8  8b442404  MOV EAX,dword ptr [ESP + 0x4]\n00417ccc  8b542410  MOV EDX,dword ptr [ESP + 0x10]\n00417cd0  8910  MOV dword ptr [EAX],EDX\n00417cd2  8b442408  MOV EAX,dword ptr [ESP + 0x8]\n00417cd6  8b542414  MOV EDX,dword ptr [ESP + 0x14]\n00417cda  8910  MOV dword ptr [EAX],EDX\n00417cdc  81c4b4000000  ADD ESP,0xb4\n00417ce2  5d  POP EBP\n00417ce3  5f  POP EDI\n00417ce4  5e  POP ESI\n00417ce5  5b  POP EBX\n00417ce6  c3  RET\n",
+  "data_references": [
+    {
+      "from": "00417aac",
+      "to": "0043dea8",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417ab5",
+      "to": "0043dea4",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417c11",
+      "to": "0043dea8",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417c19",
+      "to": "0043dea4",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417c20",
+      "to": "0043dea4",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417c4e",
+      "to": "0043dea4",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417c54",
+      "to": "0043dea8",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417cb1",
+      "to": "0043dea8",
+      "type": "undefined4",
+      "value": "0x0"
+    },
+    {
+      "from": "00417cba",
+      "to": "0043dea4",
+      "type": "undefined4",
+      "value": "0x0"
+    }
+  ],
+  "callers": [
+    {
+      "address": "004170cc",
+      "name": "appendDemangledType"
+    },
+    {
+      "address": "00417d04",
+      "name": "demangleBorlandSymbol"
+    }
+  ],
+  "callees": [
+    {
+      "address": "00428370",
+      "name": "FUN_00428370"
+    },
+    {
+      "address": "004170cc",
+      "name": "appendDemangledType"
+    },
+    {
+      "address": "0042c1c2",
+      "name": "FUN_0042c1c2"
+    }
+  ],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Decodes arguments, ellipsis, and prior-type back-references. */\n\nvoid __fastcall appendDemangledArgumentList(uint *param_1,undefined4 *param_2)\n\n{\n  char cVar1;\n  int *in_EAX;\n  int iVar2;\n  uint uVar3;\n  uint uVar4;\n  uint uVar5;\n  uint unaff_EBX;\n  undefined4 *puVar6;\n  char *pcVar7;\n  uint uVar8;\n  char *pcVar9;\n  char *local_b8;\n  char *local_b4;\n  uint local_b0;\n  uint local_ac;\n  char *local_a8;\n  char *pcStack_a4;\n  undefined4 local_a0 [36];\n  \n  local_b8 = (char *)*in_EAX;\n  local_b4 = (char *)*param_2;\n  local_b0 = *param_1;\n  uVar8 = 0;\n  local_ac = DAT_0043dea8;\n  local_a8 = DAT_0043dea4;\n  if (local_b0 != 0) {\n    *local_b4 = '(';\n    local_b4 = local_b4 + 1;\n    local_b0 = local_b0 - 1;\n    *local_b4 = '\\0';\n  }\n  if (*local_b8 == 'v') {\n    local_b8 = local_b8 + 1;\n  }\n  else {\n    puVar6 = local_a0;\nLAB_00417af1:\n    uVar8 = uVar8 + 1;\n    puVar6 = puVar6 + 1;\n    if (0x23 < uVar8) {\n      FUN_0042c1c2(0x43de84);\n    }\n    *puVar6 = 0;\n    if (*local_b8 == 't') {\n      pcVar7 = local_b8 + 1;\n      iVar2 = (int)*pcVar7;\n      if (((&DAT_0043b7d9)[iVar2] & 2) == 0) {\n        if (((&DAT_0043b7d9)[*pcVar7] & 8) == 0) {\n          FUN_0042c1c2(0x43de84);\n        }\n        else {\n          unaff_EBX = iVar2 - 0x57;\n        }\n      }\n      else {\n        unaff_EBX = iVar2 - 0x30;\n      }\n      if (uVar8 < unaff_EBX) {\n        FUN_0042c1c2(0x43de84);\n      }\n      if (*pcVar7 != '\\0') {\n        pcVar7 = local_b8 + 2;\n      }\n      local_b8 = pcVar7;\n      if ((char *)local_a0[unaff_EBX] == (char *)0x0) {\n        FUN_0042c1c2(0x43de84);\n      }\n      else {\n        uVar3 = FUN_00428370((char *)local_a0[unaff_EBX]);\n        if (local_b0 < uVar3) {\n          local_b0 = 0;\n        }\n        else {\n          uVar4 = 0xffffffff;\n          pcVar7 = (char *)local_a0[unaff_EBX];\n          do {\n            pcVar9 = pcVar7;\n            if (uVar4 == 0) break;\n            uVar4 = uVar4 - 1;\n            pcVar9 = pcVar7 + 1;\n            cVar1 = *pcVar7;\n            pcVar7 = pcVar9;\n          } while (cVar1 != '\\0');\n          uVar4 = ~uVar4;\n          pcVar7 = pcVar9 + -uVar4;\n          pcVar9 = local_b4;\n          for (uVar5 = uVar4 >> 2; uVar5 != 0; uVar5 = uVar5 - 1) {\n            *(undefined4 *)pcVar9 = *(undefined4 *)pcVar7;\n            pcVar7 = pcVar7 + 4;\n            pcVar9 = pcVar9 + 4;\n          }\n          for (uVar4 = uVar4 & 3; uVar4 != 0; uVar4 = uVar4 - 1) {\n            *pcVar9 = *pcVar7;\n            pcVar7 = pcVar7 + 1;\n            pcVar9 = pcVar9 + 1;\n          }\n          local_b4 = local_b4 + uVar3;\n          local_b0 = local_b0 - uVar3;\n        }\n      }\n    }\n    else {\n      pcStack_a4 = local_b4;\n      appendDemangledType(&local_b0,&local_b4,(char *)0x0);\n      iVar2 = FUN_00428370(pcStack_a4);\n      uVar3 = iVar2 + 1;\n      if (uVar3 <= DAT_0043dea8) {\n        *puVar6 = DAT_0043dea4;\n        uVar4 = 0xffffffff;\n        pcVar7 = pcStack_a4;\n        do {\n          pcVar9 = pcVar7;\n          if (uVar4 == 0) break;\n          uVar4 = uVar4 - 1;\n          pcVar9 = pcVar7 + 1;\n          cVar1 = *pcVar7;\n          pcVar7 = pcVar9;\n        } while (cVar1 != '\\0');\n        uVar4 = ~uVar4;\n        pcVar7 = pcVar9 + -uVar4;\n        pcVar9 = DAT_0043dea4;\n        for (uVar5 = uVar4 >> 2; uVar5 != 0; uVar5 = uVar5 - 1) {\n          *(undefined4 *)pcVar9 = *(undefined4 *)pcVar7;\n          pcVar7 = pcVar7 + 4;\n          pcVar9 = pcVar9 + 4;\n        }\n        for (uVar4 = uVar4 & 3; uVar4 != 0; uVar4 = uVar4 - 1) {\n          *pcVar9 = *pcVar7;\n          pcVar7 = pcVar7 + 1;\n          pcVar9 = pcVar9 + 1;\n        }\n        DAT_0043dea4 = DAT_0043dea4 + uVar3;\n        DAT_0043dea8 = DAT_0043dea8 - uVar3;\n      }\n    }\n    if (((&DAT_0043b7d9)[*local_b8] & 0xe) != 0) {\n      if (local_b0 != 0) {\n        *local_b4 = ',';\n        local_b4 = local_b4 + 1;\n        *local_b4 = '\\0';\n        local_b0 = local_b0 - 1;\n      }\n      goto LAB_00417af1;\n    }\n  }\n  if (local_b0 != 0) {\n    *local_b4 = ')';\n    local_b4 = local_b4 + 1;\n    local_b0 = local_b0 - 1;\n  }\n  *local_b4 = '\\0';\n  DAT_0043dea8 = local_ac;\n  DAT_0043dea4 = local_a8;\n  *in_EAX = (int)local_b8;\n  *param_2 = local_b4;\n  *param_1 = local_b0;\n  return;\n}\n\n"
+}

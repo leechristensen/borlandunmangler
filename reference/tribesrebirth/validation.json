@@ -1,0 +1,698 @@
+{
+  "total": 89159,
+  "parsed": 89159,
+  "byte_exact_round_trips": 89021,
+  "parse_errors": [],
+  "encoding_failures": [
+    {
+      "mangled": "@$vc1$FNF4$2D$0$",
+      "actual": "@$vc1$FFF0C$2D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$31$0$",
+      "actual": "@$vc1$FFF0C$31$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$35$0$",
+      "actual": "@$vc1$FFF0C$35$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$39$0$",
+      "actual": "@$vc1$FFF0C$39$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$3D$0$",
+      "actual": "@$vc1$FFF0C$3D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$41$0$",
+      "actual": "@$vc1$FFF0C$41$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$45$0$",
+      "actual": "@$vc1$FFF0C$45$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$69$0$",
+      "actual": "@$vc1$FFF0C$69$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$6D$0$",
+      "actual": "@$vc1$FFF0C$6D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$71$0$",
+      "actual": "@$vc1$FFF0C$71$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$75$0$",
+      "actual": "@$vc1$FFF0C$75$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$79$0$",
+      "actual": "@$vc1$FFF0C$79$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$7D$0$",
+      "actual": "@$vc1$FFF0C$7D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF4$81$0$",
+      "actual": "@$vc1$FFF0C$81$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$41$0$",
+      "actual": "@$vc1$FFF0A$41$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$45$0$",
+      "actual": "@$vc1$FFF0A$45$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$49$0$",
+      "actual": "@$vc1$FFF0A$49$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$4D$0$",
+      "actual": "@$vc1$FFF0A$4D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$51$0$",
+      "actual": "@$vc1$FFF0A$51$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$55$0$",
+      "actual": "@$vc1$FFF0A$55$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$59$0$",
+      "actual": "@$vc1$FFF0A$59$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$5D$0$",
+      "actual": "@$vc1$FFF0A$5D$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$vc1$FNF6$61$0$",
+      "actual": "@$vc1$FFF0A$61$0$",
+      "error": null
+    },
+    {
+      "mangled": "@$xt$350std@%pair$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@iterator$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEEzxjx",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@$xt$362std@%pair$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@const_iterator$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPAzx72",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@$xt$p350std@%pair$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@iterator$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEzxir",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@$xt$p362std@%pair$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@const_iterator$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPzx84",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm67%TBdtEventSinkV5$tm7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tm7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm67%TBdtEventSinkV5$tm7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%m7TDBEdit13_TMouseButton12_TShiftSp4",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm67%TBdtEventSinkV5$tm7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm67%TBdtEventSinkV5$tm7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%m7TDBMemo13_TMouseButton12_TShiftSp4",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm67%TBdtEventSinkV5$tm7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tm7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm67%TBdtEventSinkV5$tm7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%m7TDBText13_TMouseButton12_TShiftSp4",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm10TDBListBox$tm11TVbxControl$ts$ts$t10TDragState%$tm10TDBListBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm68%TBdtEventSinkV5$tm10TDBListBox$tm11TVbxControl$ts$ts$t10TDragState%m10TDBListBoxm11TVbxControlss10k8",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%m8TDBImage13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8dTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8dTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8dTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%m8dTDBEdit13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8dTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8dTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8dTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%m8dTDBMemo13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8dTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8dTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8dTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%m8dTDBText13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%m8iTDBEdit13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%m8iTDBMemo13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%m8iTDBText13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8uTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8uTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8uTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%m8uTDBEdit13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8uTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8uTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8uTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%m8uTDBMemo13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm68%TBdtEventSinkV5$tm8uTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tm8uTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm68%TBdtEventSinkV5$tm8uTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%m8uTDBText13_TMouseButton12_TShjW",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm11TDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%$tm11TDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm69%TBdtEventSinkV5$tm11TDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%m11TDBCheckBoxm11TVbxControlfK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm11TDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%$tm11TDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm69%TBdtEventSinkV5$tm11TDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%m11TDBComboBoxm11TVbxControlfK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm11dTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%$tm11dTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm69%TBdtEventSinkV5$tm11dTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%m11dTDBListBoxm11TVbxControlfK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm11iTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%$tm11iTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm69%TBdtEventSinkV5$tm11iTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%m11iTDBListBoxm11TVbxControlfK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm11uTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%$tm11uTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm69%TBdtEventSinkV5$tm11uTDBListBox$tm11TVbxControl$ts$ts$t10TDragState%m11uTDBListBoxm11TVbxControlfK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm9dTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tm9dTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm69%TBdtEventSinkV5$tm9dTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%m9dTDBImage13_TMouseButton12dK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tm9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm69%TBdtEventSinkV5$tm9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%m9iTDBImage13_TMouseButton12dK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm69%TBdtEventSinkV5$tm9uTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tm9uTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm69%TBdtEventSinkV5$tm9uTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%m9uTDBImage13_TMouseButton12dK",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12TDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%$tm12TDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12TDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%m12TDBNavigatorm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12dTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12dTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12dTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%m12dTDBCheckBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12dTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12dTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12dTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%m12dTDBComboBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12iTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12iTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12iTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%m12iTDBCheckBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12iTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12iTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12iTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%m12iTDBComboBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12uTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12uTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12uTDBCheckBox$tm11TVbxControl$ts$ts$t10TDragState%m12uTDBCheckBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm70%TBdtEventSinkV5$tm12uTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%$tm12uTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm70%TBdtEventSinkV5$tm12uTDBComboBox$tm11TVbxControl$ts$ts$t10TDragState%m12uTDBComboBoxm11TVbxCon1S",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tm10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm71%TBdtEventSinkV5$tm10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%m10TDBListBox13_TMouse8a",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm13TDBLookupList$tm11TVbxControl$ts$ts$t10TDragState%$tm13TDBLookupList$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm71%TBdtEventSinkV5$tm13TDBLookupList$tm11TVbxControl$ts$ts$t10TDragState%m13TDBLookupListm11TVb8e",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm13TDBRadioGroup$tm11TVbxControl$ts$ts$t10TDragState%$tm13TDBRadioGroup$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm71%TBdtEventSinkV5$tm13TDBRadioGroup$tm11TVbxControl$ts$ts$t10TDragState%m13TDBRadioGroupm11TVb8e",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm13dTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%$tm13dTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm71%TBdtEventSinkV5$tm13dTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%m13dTDBNavigatorm11TVb8e",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm13iTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%$tm13iTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm71%TBdtEventSinkV5$tm13iTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%m13iTDBNavigatorm11TVb8e",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm71%TBdtEventSinkV5$tm13uTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%$tm13uTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%@$bcall$xqm71%TBdtEventSinkV5$tm13uTDBNavigator$tm11TVbxControl$ts$ts$t10TDragState%m13uTDBNavigatorm11TVb8e",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm72%TBdtEventSinkV5$tm11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tm11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm72%TBdtEventSinkV5$tm11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%m11TDBCheckBox13_TMF2",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm72%TBdtEventSinkV5$tm11dTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tm11dTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm72%TBdtEventSinkV5$tm11dTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%m11dTDBListBox13_TMF2",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm72%TBdtEventSinkV5$tm11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tm11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm72%TBdtEventSinkV5$tm11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%m11iTDBListBox13_TMF2",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm72%TBdtEventSinkV5$tm11uTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tm11uTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm72%TBdtEventSinkV5$tm11uTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%m11uTDBListBox13_TMF2",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm75%TBdtEventSinkV5$tm14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm75%TBdtEventSinkV5$tm14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%m14TDBLookWC",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm76%TBdtEventSinkV5$tm15dTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm15dTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm76%TBdtEventSinkV5$tm15dTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%m15dTDBxx",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm76%TBdtEventSinkV5$tm15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm76%TBdtEventSinkV5$tm15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%m15iTDBxx",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tm76%TBdtEventSinkV5$tm15uTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tm15uTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqm76%TBdtEventSinkV5$tm15uTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%m15uTDBxx",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr67%TBdtEventSinkV5$tr7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tr7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr67%TBdtEventSinkV5$tr7TDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%r7TDBEdit13_TMouseButton12_TShiftStazzst",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr67%TBdtEventSinkV5$tr7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tr7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr67%TBdtEventSinkV5$tr7TDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%r7TDBMemo13_TMouseButton12_TShiftStazzst",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr67%TBdtEventSinkV5$tr7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tr7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr67%TBdtEventSinkV5$tr7TDBText$t13_TMouseButton$t12_TShiftState$ts$ts%r7TDBText13_TMouseButton12_TShiftStazzst",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr68%TBdtEventSinkV5$tr10TDBListBox$tr11TVbxControl$ts$ts$t10TDragState%$tr10TDBListBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr68%TBdtEventSinkV5$tr10TDBListBox$tr11TVbxControl$ts$ts$t10TDragState%r10TDBListBoxr11TVbxControlss10TDzzmr",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr68%TBdtEventSinkV5$tr8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tr8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr68%TBdtEventSinkV5$tr8TDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%r8TDBImage13_TMouseButton12_TShifzzmE",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr68%TBdtEventSinkV5$tr8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%$tr8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr68%TBdtEventSinkV5$tr8iTDBEdit$t13_TMouseButton$t12_TShiftState$ts$ts%r8iTDBEdit13_TMouseButton12_TShifzzmE",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr68%TBdtEventSinkV5$tr8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%$tr8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr68%TBdtEventSinkV5$tr8iTDBMemo$t13_TMouseButton$t12_TShiftState$ts$ts%r8iTDBMemo13_TMouseButton12_TShifzzmE",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr68%TBdtEventSinkV5$tr8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%$tr8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr68%TBdtEventSinkV5$tr8iTDBText$t13_TMouseButton$t12_TShiftState$ts$ts%r8iTDBText13_TMouseButton12_TShifzzmE",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr69%TBdtEventSinkV5$tr11TDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%$tr11TDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr69%TBdtEventSinkV5$tr11TDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%r11TDBCheckBoxr11TVbxControlsszziu",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr69%TBdtEventSinkV5$tr11TDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%$tr11TDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr69%TBdtEventSinkV5$tr11TDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%r11TDBComboBoxr11TVbxControlsszziu",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr69%TBdtEventSinkV5$tr11iTDBListBox$tr11TVbxControl$ts$ts$t10TDragState%$tr11iTDBListBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr69%TBdtEventSinkV5$tr11iTDBListBox$tr11TVbxControl$ts$ts$t10TDragState%r11iTDBListBoxr11TVbxControlsszziu",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr69%TBdtEventSinkV5$tr9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%$tr9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr69%TBdtEventSinkV5$tr9iTDBImage$t13_TMouseButton$t12_TShiftState$ts$ts%r9iTDBImage13_TMouseButton12_TzzgU",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr70%TBdtEventSinkV5$tr12TDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%$tr12TDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr70%TBdtEventSinkV5$tr12TDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%r12TDBNavigatorr11TVbxContrzzbm",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr70%TBdtEventSinkV5$tr12iTDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%$tr12iTDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr70%TBdtEventSinkV5$tr12iTDBCheckBox$tr11TVbxControl$ts$ts$t10TDragState%r12iTDBCheckBoxr11TVbxContrzzbm",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr70%TBdtEventSinkV5$tr12iTDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%$tr12iTDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr70%TBdtEventSinkV5$tr12iTDBComboBox$tr11TVbxControl$ts$ts$t10TDragState%r12iTDBComboBoxr11TVbxContrzzbm",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr71%TBdtEventSinkV5$tr10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tr10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr71%TBdtEventSinkV5$tr10TDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%r10TDBListBox13_TMouseBuzz55",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr71%TBdtEventSinkV5$tr13TDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%$tr13TDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr71%TBdtEventSinkV5$tr13TDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%r13TDBLookupListr11TVbxCzz5c",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr71%TBdtEventSinkV5$tr13TDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%$tr13TDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr71%TBdtEventSinkV5$tr13TDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%r13TDBRadioGroupr11TVbxCzz5c",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr71%TBdtEventSinkV5$tr13iTDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%$tr13iTDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr71%TBdtEventSinkV5$tr13iTDBNavigator$tr11TVbxControl$ts$ts$t10TDragState%r13iTDBNavigatorr11TVbxCzz5c",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr72%TBdtEventSinkV5$tr11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tr11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr72%TBdtEventSinkV5$tr11TDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%r11TDBCheckBox13_TMouzzBQ",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr72%TBdtEventSinkV5$tr11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tr11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr72%TBdtEventSinkV5$tr11iTDBListBox$t13_TMouseButton$t12_TShiftState$ts$ts%r11iTDBListBox13_TMouzzBQ",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr72%TBdtEventSinkV5$tr14TDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%$tr14TDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr72%TBdtEventSinkV5$tr14TDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%r14TDBLookupCombor11TzzBj",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr72%TBdtEventSinkV5$tr14iTDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%$tr14iTDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr72%TBdtEventSinkV5$tr14iTDBLookupList$tr11TVbxControl$ts$ts$t10TDragState%r14iTDBLookupListr11TzzBj",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr72%TBdtEventSinkV5$tr14iTDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%$tr14iTDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr72%TBdtEventSinkV5$tr14iTDBRadioGroup$tr11TVbxControl$ts$ts$t10TDragState%r14iTDBRadioGroupr11TzzBj",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr73%TBdtEventSinkV5$tr12iTDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%$tr12iTDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr73%TBdtEventSinkV5$tr12iTDBCheckBox$t13_TMouseButton$t12_TShiftState$ts$ts%r12iTDBCheckBox13_zzIz",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr73%TBdtEventSinkV5$tr15iTDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%$tr15iTDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%@$bcall$xqr73%TBdtEventSinkV5$tr15iTDBLookupCombo$tr11TVbxControl$ts$ts$t10TDragState%r15iTDBLookupCombozzFY",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr75%TBdtEventSinkV5$tr14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tr14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr75%TBdtEventSinkV5$tr14TDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%r14TDBLookupzzSZ",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TFunctorV6$tr76%TBdtEventSinkV5$tr15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%$tr15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%@$bcall$xqr76%TBdtEventSinkV5$tr15iTDBLookupCombo$t13_TMouseButton$t12_TShiftState$ts$ts%r15iTDBLozz_v",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm29%TBdtEventSinkV1$tm8TStrings%$tm8TStrings$t18TDBListBox@prItems$tM18TDBListBox@prItemsqm29%TBdtEventSinkV1$tm8TStrings%m8TStrings$v%@$bctr$qm18TDBListBox@prItemsmxM18TDBListBox@prItemsqm29%TBdtEventSinkV1$tm8TStrings%m8TStrqf",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm29%TBdtEventSinkV1$tm8TStrings%$tm8TStrings$t19TDBComboBox@prItems$tM19TDBComboBox@prItemsqm29%TBdtEventSinkV1$tm8TStrings%m8TStrings$v%@$bctr$qm19TDBComboBox@prItemsmxM19TDBComboBox@prItemsqm29%TBdtEventSinkV1$tm8TStrings%m8kD",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm29%TBdtEventSinkV1$tm8TStrings%$tm8TStrings$t21TDBRadioGroup@prItems$tM21TDBRadioGroup@prItemsqm29%TBdtEventSinkV1$tm8TStrings%m8TStrings$v%@$bctr$qm21TDBRadioGroup@prItemsmxM21TDBRadioGroup@prItemsqm29%TBdtEventSinkV1$tm8TSt16",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm29%TBdtEventSinkV1$tm8TStrings%$tm8TStrings$t22TDBRadioGroup@prValues$tM22TDBRadioGroup@prValuesqm29%TBdtEventSinkV1$tm8TStrings%m8TStrings$v%@$bctr$qm22TDBRadioGroup@prValuesmxM22TDBRadioGroup@prValuesqm29%TBdtEventSinkV1$tm6U",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9dTStrings%$tm9dTStrings$t16dTDBMemo@prLines$tM16dTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrings$v%@$bctr$qm16dTDBMemo@prLinesmxM16dTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrinuV",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9dTStrings%$tm9dTStrings$t19dTDBListBox@prItems$tM19dTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrings$v%@$bctr$qm19dTDBListBox@prItemsmxM19dTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9dTStrincU",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9dTStrings%$tm9dTStrings$t20dTDBComboBox@prItems$tM20dTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrings$v%@$bctr$qm20dTDBComboBox@prItemsmxM20dTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9dTS4Y",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9dTStrings%$tm9dTStrings$t22dTDBRadioGroup@prItems$tM22dTDBRadioGroup@prItemsqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrings$v%@$bctr$qm22dTDBRadioGroup@prItemsmxM22dTDBRadioGroup@prItemsqm30%TBdtEventSinkVFy",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9dTStrings%$tm9dTStrings$t23dTDBRadioGroup@prValues$tM23dTDBRadioGroup@prValuesqm30%TBdtEventSinkV1$tm9dTStrings%m9dTStrings$v%@$bctr$qm23dTDBRadioGroup@prValuesmxM23dTDBRadioGroup@prValuesqm30%TBdtEventSL5",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9iTStrings%$tm9iTStrings$t16iTDBMemo@prLines$tM16iTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrings$v%@$bctr$qm16iTDBMemo@prLinesmxM16iTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrinuV",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9iTStrings%$tm9iTStrings$t19iTDBListBox@prItems$tM19iTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrings$v%@$bctr$qm19iTDBListBox@prItemsmxM19iTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9iTStrincZ",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9iTStrings%$tm9iTStrings$t20iTDBComboBox@prItems$tM20iTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrings$v%@$bctr$qm20iTDBComboBox@prItemsmxM20iTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9iTS5x",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9iTStrings%$tm9iTStrings$t22iTDBRadioGroup@prItems$tM22iTDBRadioGroup@prItemsqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrings$v%@$bctr$qm22iTDBRadioGroup@prItemsmxM22iTDBRadioGroup@prItemsqm30%TBdtEventSinkVFo",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9iTStrings%$tm9iTStrings$t23iTDBRadioGroup@prValues$tM23iTDBRadioGroup@prValuesqm30%TBdtEventSinkV1$tm9iTStrings%m9iTStrings$v%@$bctr$qm23iTDBRadioGroup@prValuesmxM23iTDBRadioGroup@prValuesqm30%TBdtEventSLF",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9uTStrings%$tm9uTStrings$t16uTDBMemo@prLines$tM16uTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrings$v%@$bctr$qm16uTDBMemo@prLinesmxM16uTDBMemo@prLinesqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrinuV",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9uTStrings%$tm9uTStrings$t19uTDBListBox@prItems$tM19uTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrings$v%@$bctr$qm19uTDBListBox@prItemsmxM19uTDBListBox@prItemsqm30%TBdtEventSinkV1$tm9uTStrinbp",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9uTStrings%$tm9uTStrings$t20uTDBComboBox@prItems$tM20uTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrings$v%@$bctr$qm20uTDBComboBox@prItemsmxM20uTDBComboBox@prItemsqm30%TBdtEventSinkV1$tm9uTS5l",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9uTStrings%$tm9uTStrings$t22uTDBRadioGroup@prItems$tM22uTDBRadioGroup@prItemsqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrings$v%@$bctr$qm22uTDBRadioGroup@prItemsmxM22uTDBRadioGroup@prItemsqm30%TBdtEventSinkVF9",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tm30%TBdtEventSinkV1$tm9uTStrings%$tm9uTStrings$t23uTDBRadioGroup@prValues$tM23uTDBRadioGroup@prValuesqm30%TBdtEventSinkV1$tm9uTStrings%m9uTStrings$v%@$bctr$qm23uTDBRadioGroup@prValuesmxM23uTDBRadioGroup@prValuesqm30%TBdtEventSMx",
+      "actual": null,
+      "error": "frontend-truncated symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr29%TBdtEventSinkV1$tr8TStrings%$tr8TStrings$t18TDBListBox@prItems$tM18TDBListBox@prItemsqr29%TBdtEventSinkV1$tr8TStrings%r8TStrings$v%@$bctr$qr18TDBListBox@prItemsrxM18TDBListBox@prItemsqr29%TBdtEventSinkV1$tr8TStrings%r8TStrinzzuV",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr29%TBdtEventSinkV1$tr8TStrings%$tr8TStrings$t19TDBComboBox@prItems$tM19TDBComboBox@prItemsqr29%TBdtEventSinkV1$tr8TStrings%r8TStrings$v%@$bctr$qr19TDBComboBox@prItemsrxM19TDBComboBox@prItemsqr29%TBdtEventSinkV1$tr8TStrings%r8TSzznZ",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr29%TBdtEventSinkV1$tr8TStrings%$tr8TStrings$t21TDBRadioGroup@prItems$tM21TDBRadioGroup@prItemsqr29%TBdtEventSinkV1$tr8TStrings%r8TStrings$v%@$bctr$qr21TDBRadioGroup@prItemsrxM21TDBRadioGroup@prItemsqr29%TBdtEventSinkV1$tr8TStrizzbs",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr29%TBdtEventSinkV1$tr8TStrings%$tr8TStrings$t22TDBRadioGroup@prValues$tM22TDBRadioGroup@prValuesqr29%TBdtEventSinkV1$tr8TStrings%r8TStrings$v%@$bctr$qr22TDBRadioGroup@prValuesrxM22TDBRadioGroup@prValuesqr29%TBdtEventSinkV1$tr8Tzz4L",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr30%TBdtEventSinkV1$tr9iTStrings%$tr9iTStrings$t16iTDBMemo@prLines$tM16iTDBMemo@prLinesqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStrings$v%@$bctr$qr16iTDBMemo@prLinesrxM16iTDBMemo@prLinesqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStringszzx2",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr30%TBdtEventSinkV1$tr9iTStrings%$tr9iTStrings$t19iTDBListBox@prItems$tM19iTDBListBox@prItemsqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStrings$v%@$bctr$qr19iTDBListBox@prItemsrxM19iTDBListBox@prItemsqr30%TBdtEventSinkV1$tr9iTStringszzfB",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr30%TBdtEventSinkV1$tr9iTStrings%$tr9iTStrings$t20iTDBComboBox@prItems$tM20iTDBComboBox@prItemsqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStrings$v%@$bctr$qr20iTDBComboBox@prItemsrxM20iTDBComboBox@prItemsqr30%TBdtEventSinkV1$tr9iTStrzz13",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr30%TBdtEventSinkV1$tr9iTStrings%$tr9iTStrings$t22iTDBRadioGroup@prItems$tM22iTDBRadioGroup@prItemsqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStrings$v%@$bctr$qr22iTDBRadioGroup@prItemsrxM22iTDBRadioGroup@prItemsqr30%TBdtEventSinkV1$zzD_",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@%TMemberTranslatorV2$tr30%TBdtEventSinkV1$tr9iTStrings%$tr9iTStrings$t23iTDBRadioGroup@prValues$tM23iTDBRadioGroup@prValuesqr30%TBdtEventSinkV1$tr9iTStrings%r9iTStrings$v%@$bctr$qr23iTDBRadioGroup@prValuesrxM23iTDBRadioGroup@prValuesqr30%TBdtEventSinzzIa",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%pair$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@iterator$t165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tfzxdX",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%pair$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@const_iterator$t171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENzxFi",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@$basg$qqrrx156std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%selzyBC",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@__copy$qqrp169std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%selzyZo",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@__erase$qqrp169std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%sezyYi",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@__insert$qqrp169std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%szxMT",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@erase$qqr165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%seleczyNf",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@erase$qqr165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%seleczyPX",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@insert$qqr165std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%selezx9i",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@insert$qqr171std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%selezxzM",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@maximum$qqrp169std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%sezyYi",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    },
+    {
+      "mangled": "@std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%select1st$t32std@%pair$t15tagPALETTEENTRY$tf%$t15tagPALETTEENTRY%$t10PEntryLess%@minimum$qqrp169std@%rb_tree$t15tagPALETTEENTRY$t32std@%pair$t15tagPALETTEENTRY$tf%$t70std@%sezyYi",
+      "actual": null,
+      "error": "shortened symbol lost its semantic tail"
+    }
+  ]
+}

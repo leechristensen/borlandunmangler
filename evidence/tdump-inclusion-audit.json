@@ -1,0 +1,13 @@
+{
+  "scope": "969 SHA-256-unique OBJ/LIB files from reference/tribesrebirth/inventory.json",
+  "tdump_role": "historical raw symbol listing only; not a parser, demangler, or encoder oracle",
+  "tdump_rows": 466820,
+  "tdump_unique_decorated_names": 89137,
+  "direct_unique_decorated_names": 89159,
+  "tdump_missing_from_direct": 0,
+  "direct_not_listed_by_tdump": 22,
+  "tdump_rows_sha256": "09119a258e8b5a5121be362f4ae8a4298af181893390d01bfbc010608b1a7871",
+  "tdump_unique_names_sha256": "9a709e95b23744a2b9cb836a3a8fcb5a3430d285da0c719ac29dfc9503031202",
+  "direct_corpus_sha256": "f3d98f2c7b9433d9d141625cb063d2b4899d367e94567663ab86b4253cb1358a",
+  "comparison": "comm -23 tdump_unique direct_unique produced zero lines"
+}

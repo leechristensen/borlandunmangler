@@ -1,0 +1,59 @@
+{
+  "binary": "reference/tdump/tdump.exe",
+  "md5": "3fda1fd2a10a0046b790d3cc8ec8e677",
+  "sha256": "df89eadcfe5614973c8121bfc1b83afab2e8b55fb4be18aee668a8bcb4112c35",
+  "image_base": "00400000",
+  "address": "00416bac",
+  "rva": 93100,
+  "ghidra_name": "formatTypedDescriptor",
+  "signature": "undefined formatTypedDescriptor(uint param_1, undefined4 param_2)",
+  "instruction_sha256": "845a2796da0f4b4802a1179f8e319fe361ccd30c60838b781834ead001c4a670",
+  "disassembly": "00416bac  56  PUSH ESI\n00416bad  57  PUSH EDI\n00416bae  83c4f4  ADD ESP,-0xc\n00416bb1  894c2408  MOV dword ptr [ESP + 0x8],ECX\n00416bb5  89542404  MOV dword ptr [ESP + 0x4],EDX\n00416bb9  890424  MOV dword ptr [ESP],EAX\n00416bbc  837c24080b  CMP dword ptr [ESP + 0x8],0xb\n00416bc1  7243  JC 0x00416c06\n00416bc3  8b0424  MOV EAX,dword ptr [ESP]\n00416bc6  be1b444300  MOV ESI,0x43441b\n00416bcb  8bf8  MOV EDI,EAX\n00416bcd  8bc7  MOV EAX,EDI\n00416bcf  a5  MOVSD ES:EDI,ESI\n00416bd0  a5  MOVSD ES:EDI,ESI\n00416bd1  66a5  MOVSW ES:EDI,ESI\n00416bd3  a4  MOVSB ES:EDI,ESI\n00416bd4  8304240a  ADD dword ptr [ESP],0xa\n00416bd8  836c24080a  SUB dword ptr [ESP + 0x8],0xa\n00416bdd  6a00  PUSH 0x0\n00416bdf  8d4c240c  LEA ECX,[ESP + 0xc]\n00416be3  8d542404  LEA EDX,[ESP + 0x4]\n00416be7  8d442408  LEA EAX,[ESP + 0x8]\n00416beb  e8dc040000  CALL 0x004170cc\n00416bf0  837c240800  CMP dword ptr [ESP + 0x8],0x0\n00416bf5  7409  JZ 0x00416c00\n00416bf7  8b0424  MOV EAX,dword ptr [ESP]\n00416bfa  c6005d  MOV byte ptr [EAX],0x5d\n00416bfd  ff0424  INC dword ptr [ESP]\n00416c00  8b0424  MOV EAX,dword ptr [ESP]\n00416c03  c60000  MOV byte ptr [EAX],0x0\n00416c06  83c40c  ADD ESP,0xc\n00416c09  5f  POP EDI\n00416c0a  5e  POP ESI\n00416c0b  c3  RET\n",
+  "data_references": [
+    {
+      "from": "00416bc6",
+      "to": "0043441b",
+      "type": "undefined4",
+      "value": "0x70745f5f"
+    },
+    {
+      "from": "00416bcf",
+      "to": "0043441b",
+      "type": "undefined4",
+      "value": "0x70745f5f"
+    },
+    {
+      "from": "00416bd0",
+      "to": "0043441f",
+      "type": "undefined4",
+      "value": "0x5f637364"
+    },
+    {
+      "from": "00416bd1",
+      "to": "00434423",
+      "type": "undefined2",
+      "value": "0x5b5f"
+    },
+    {
+      "from": "00416bd3",
+      "to": "00434425",
+      "type": "undefined1",
+      "value": "0x0"
+    }
+  ],
+  "callers": [
+    {
+      "address": "00417d04",
+      "name": "demangleBorlandSymbol"
+    }
+  ],
+  "callees": [
+    {
+      "address": "004170cc",
+      "name": "appendDemangledType"
+    }
+  ],
+  "decompile_completed": true,
+  "decompiler_message": "",
+  "decompilation": "\n/* Formats __tpdsc__[ followed by a recursively decoded Borland type. */\n\nvoid __fastcall formatTypedDescriptor(uint param_1,undefined4 param_2)\n\n{\n  undefined4 *in_EAX;\n  undefined1 *local_14;\n  undefined4 local_10;\n  uint local_c;\n  \n  if (10 < param_1) {\n    *in_EAX = DAT_0043441b;\n    in_EAX[1] = DAT_0043441f;\n    *(undefined2 *)(in_EAX + 2) = DAT_00434423;\n    *(undefined1 *)((int)in_EAX + 10) = DAT_00434425;\n    local_14 = (undefined1 *)((int)in_EAX + 10);\n    local_c = param_1 - 10;\n    local_10 = param_2;\n    appendDemangledType(&local_c,&local_14,(char *)0x0);\n    if (local_c != 0) {\n      *local_14 = 0x5d;\n      local_14 = local_14 + 1;\n    }\n    *local_14 = 0;\n  }\n  return;\n}\n\n"
+}

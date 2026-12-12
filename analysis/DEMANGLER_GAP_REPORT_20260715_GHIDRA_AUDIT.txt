@@ -1,0 +1,82 @@
+program=bcc32.exe
+sha256=69c0ac63d34cdf9c73566d81e92189c68ca17923bd890197c8a80bdd7b6f197f
+image_base=00400000
+PASS function exists at 00471580
+PASS 00471580 name=mangleEmitType
+PASS 00471580 decompiles
+FUNCTION 00471580 mangleEmitType body=00471580..00471783
+PASS kind-0x16 dispatch exists
+PASS kind-0x16 emits parameters
+PASS kind-0x16 emits return delimiter
+PASS post-delimiter x flag exists
+PASS post-delimiter w flag exists
+PASS post-CV recursion uses related/return type
+TYPE16 wire=q<params>$[x][w]<related_type>; database does not label these bits as function-CV
+PASS function exists at 00471320
+PASS 00471320 name=mangleEmitAtAndScope
+PASS 00471320 decompiles
+FUNCTION 00471320 mangleEmitAtAndScope body=00471320..0047136d
+PASS scope linkage flag 0x40 controls separator bit 2
+PASS force separator is ORed
+PASS separator append is guarded
+PASS separator base is 0x2f
+PASS function exists at 00471f90
+PASS 00471f90 name=mangleEncodeSymbol
+PASS 00471f90 decompiles
+FUNCTION 00471f90 mangleEncodeSymbol body=00471f90..00472069
+PASS distinguished owner supplies force bit 4
+SEPARATOR reachable branch values: scope-only=1, force-only=3, both=5
+SEPARATOR slash '/' is impossible here: value zero fails the append guard
+PASS function exists at 004718a4
+PASS 004718a4 name=mangleEmitOperatorName
+PASS 004718a4 decompiles
+FUNCTION 004718a4 mangleEmitOperatorName body=004718a4..00471b65
+PASS operator default exists
+PASS operator default selects primitive token pool base
+PASS primitive token pool base string is ?
+OPERATOR default wire=$b? confirmed
+PASS function exists at 00471f08
+PASS 00471f08 name=mangleEmitVirtualThunk
+PASS 00471f08 decompiles
+FUNCTION 00471f08 mangleEmitVirtualThunk body=00471f08..00471f8e
+PASS thunk digit adds ASCII 1
+PASS thunk dispatch adds ASCII A
+PASS function exists at 00452a50
+PASS 00452a50 name=compilerFindOrCreateVirtualThunkSymbol
+PASS 00452a50 decompiles
+FUNCTION 00452a50 compilerFindOrCreateVirtualThunkSymbol body=00452a50..00452b8f
+PASS real producer derives format from boolean owner flag
+PASS real producer stores only boolean format 0/1
+PASS function exists at 004710a8
+PASS 004710a8 name=mangleAppendHexInteger
+PASS 004710a8 decompiles
+FUNCTION 004710a8 mangleAppendHexInteger body=004710a8..0047110c
+PASS hex helper reads only low 16-bit nibbles
+PASS hex helper has no sign branch
+THUNK producer format domain=0/1 -> wire digits 1/2; digit 3+ is outside real producer domain
+THUNK numeric wire domain=canonical unsigned low-u16 hex; source sign/high bits are irrecoverable
+PASS function exists at 00471110
+PASS 00471110 name=mangleEmitScopeChain
+PASS 00471110 decompiles
+FUNCTION 00471110 mangleEmitScopeChain body=00471110..00471162
+PASS special scope kind comparison exists
+PASS special scope spelling pointer is emitted
+PASS g_specialScopeSpelling memory block exists
+GLOBAL g_specialScopeSpelling address=004b7318 block=DATA initialized=true write=true
+GLOBAL g_specialScopeSpelling bytes16=00000000000000000000000000000000
+GLOBAL g_specialScopeSpelling ref from=00471148 type=READ function=mangleEmitScopeChain
+GLOBAL g_specialScopeSpelling ref from=004264b1 type=WRITE function=FUN_00426484
+GLOBAL g_specialScopeSpelling ref from=004264c6 type=READ function=FUN_00426484
+GLOBAL g_specialScopeSpelling references=3 write_references=1
+PASS g_specialScopeIdentifierKind memory block exists
+GLOBAL g_specialScopeIdentifierKind address=004b735c block=DATA initialized=true write=true
+GLOBAL g_specialScopeIdentifierKind bytes16=00000000000000000000000000000000
+GLOBAL g_specialScopeIdentifierKind ref from=00471140 type=READ function=mangleEmitScopeChain
+GLOBAL g_specialScopeIdentifierKind ref from=00426717 type=READ function=FUN_004266cc
+GLOBAL g_specialScopeIdentifierKind ref from=00444716 type=READ function=FUN_0044429c
+GLOBAL g_specialScopeIdentifierKind ref from=00457a4e type=WRITE function=FUN_00457848
+GLOBAL g_specialScopeIdentifierKind ref from=0047aee9 type=READ function=FUN_0047aea0
+GLOBAL g_specialScopeIdentifierKind ref from=0047af2f type=READ function=FUN_0047aea0
+GLOBAL g_specialScopeIdentifierKind references=6 write_references=1
+checks=48
+result=PASS
